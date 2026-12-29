@@ -65,7 +65,7 @@ Welcome to the repository for our survey paper, "A Comprehensive Survey of Direc
   * Token-level Direct Preference Optimization [[Paper]](https://arxiv.org/abs/2404.11999) (2024.04)
   * Self-Play Fine-Tuning Converts Weak Language Models to Strong Language Models [[Paper]](https://arxiv.org/abs/2401.01335) (2024.01)
   * Contrastive Preference Optimization: Pushing the Boundaries of LLM Performance in Machine Translation [[Paper]](https://arxiv.org/abs/2401.08417) (2024.01)
-  *   * Direct Preference Optimization for Neural Machine Translation with Minimum Bayes Risk Decoding [[Paper]](https://aclanthology.org/2024.naacl-short.34/) (2024.06)
+  * Direct Preference Optimization for Neural Machine Translation with Minimum Bayes Risk Decoding [[Paper]](https://aclanthology.org/2024.naacl-short.34/) (2024.06)
   * Iterative Reasoning Preference Optimization [[Paper]](https://arxiv.org/abs/2404.19733) (2024.04)
   * Critical Tokens Matter: Token-Level Contrastive Estimation Enhence LLM's Reasoning Capability [[Paper]](https://arxiv.org/abs/2411.19943) (2024.11)
   * Building Math Agents with Multi-Turn Iterative Preference Learning [[Paper]](https://arxiv.org/abs/2409.02392) (2024.09)
