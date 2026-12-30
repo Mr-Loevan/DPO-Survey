@@ -81,6 +81,7 @@ Welcome to the repository for our survey paper, "A Comprehensive Survey of Direc
   * Learn Your Reference Model for Real Good Alignment [[Paper]](https://openreview.net/forum?id=H0qIWXXLUR) (2024.05)
   * KL Penalty Control via Perturbation for Direct Preference Optimization [[Paper]](https://arxiv.org/abs/2502.13177) (2025.02)
   * Exploratory Preference Optimization: Harnessing Implicit Q*-Approximation for Sample-Efficient RLHF [[Paper]](https://openreview.net/forum?id=QYigQ6gXNw) (2024.09)
+  * SP^2DPO: An LLM-assisted Semantic Per-Pair DPO Generalization [[Paper]](https://arxiv.org/abs/2601.22385) (2026.01)
 
 ### RQ4: Online DPO
 ![RQ4](figs/RQ4.png)
