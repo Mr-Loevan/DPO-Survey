@@ -241,6 +241,7 @@ Welcome to the repository for our survey paper, "A Comprehensive Survey of Direc
   * On Softmax Direct Preference Optimization for Recommendation [[Paper]](https://arxiv.org/abs/2406.09215) (2024.06)
   * Finetuning Large Language Model for Personalized Ranking [[Paper]](https://arxiv.org/abs/2405.16127) (2024.05)
   * ExpandR: Teaching Dense Retrievers Beyond Queries with LLM Guidance [[Paper]](https://arxiv.org/abs/2502.17057) (2025.02)
+  * LLMs Meet Finance: Fine-Tuning Foundation Models for the Open FinLLM Leaderboard [[Paper]](https://arxiv.org/abs/2504.13125) (2025.04)
 
 
 ## 📑 Citation
